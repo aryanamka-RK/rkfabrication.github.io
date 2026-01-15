@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RK FABRICATION</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body{margin:0;font-family:Arial;background:#111;color:#fff}
+    header{background:#000;padding:20px;text-align:center}
+    nav button{margin:5px;padding:8px 14px;border:none;cursor:pointer}
+    section{padding:20px}
+    .gallery img{width:100%;max-width:300px;margin:10px;border:2px solid #444}
+    footer{background:#000;padding:10px;text-align:center}
+  </style>
+  <script>
+    function setLang(l){
+      document.querySelectorAll('[data-lang]').forEach(e=>{
+        e.style.display=e.getAttribute('data-lang')===l?'block':'none';
+      });
+    }
+  </script>
+</head>
+<body onload="setLang('hi')">
+
+<header>
+  <h1>RK FABRICATION</h1>
+  <button onclick="setLang('hi')">हिंदी</button>
+  <button onclick="setLang('en')">English</button>
+</header>
+
+<section data-lang="hi">
+  <h2>हमारे बारे में</h2>
+  <p>RK Fabrication, Sabras, Tauru (Nuh) Haryana में स्थित एक भरोसेमंद फैब्रिकेशन वर्कशॉप है।</p>
+
+  <h3>सेवाएं</h3>
+  <ul>
+    <li>शेड फैब्रिकेशन</li>
+    <li>हेवी स्ट्रक्चर वर्क</li>
+    <li>वेल्डिंग कार्य</li>
+    <li>कस्टम फैब्रिकेशन</li>
+  </ul>
+
+  <h3>संपर्क</h3>
+  <p>
+    📍 Sabras, Tauru, Nuh (Mewat), Haryana – 122105<br>
+    📞 9728401181, 9050541576, 9813715397
+  </p>
+</section>
+
+<section data-lang="en">
+  <h2>About Us</h2>
+  <p>RK Fabrication is a trusted fabrication workshop located in Sabras, Tauru (Nuh), Haryana.</p>
+
+  <h3>Services</h3>
+  <ul>
+    <li>Shed Fabrication</li>
+    <li>Heavy Structure Work</li>
+    <li>Welding Work</li>
+    <li>Custom Fabrication</li>
+  </ul>
+
+  <h3>Contact</h3>
+  <p>
+    📍 Sabras, Tauru, Nuh (Mewat), Haryana – 122105<br>
+    📞 9728401181, 9050541576, 9813715397
+  </p>
+</section>
+
+<footer>
+  © RK FABRICATION
+</footer>
+
+</body>
+</html>
